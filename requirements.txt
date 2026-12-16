@@ -1,0 +1,6 @@
+telethon>=1.36
+customtkinter>=5.2
+# opzionali: trascina e rilascia, config cifrata, cestino
+tkinterdnd2
+cryptography
+send2trash

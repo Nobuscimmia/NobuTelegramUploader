@@ -1,0 +1,17 @@
+# build e pacchetti
+build/
+dist/
+installer_output/
+__pycache__/
+*.pyc
+*.exe
+*.zip
+
+# dati personali: mai nel repo
+.nobu_tg_uploader.json
+.nobu_tg_queue.json
+.nobu_tg_uploaded.json
+.nobu_tg_tmp/
+*.session
+*.session-journal
+*.log
